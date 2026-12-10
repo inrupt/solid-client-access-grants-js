@@ -1,11 +1,12 @@
 name: End-to-end browser-based tests
 
 on:
-  push:
-    # Every change to main has already been tested in the merge queue
-    # (gh-readonly-queue/main/* branches).
-    branches-ignore:
-      - main
+  # The production test-account credentials live in the "ESS PodSpaces"
+  # environment, so these tests run only in the merge queue and by manual
+  # dispatch from main, never on a pushed branch. The environment's branch
+  # policy is limited to main and gh-readonly-queue/main/*.
+  merge_group:
+  workflow_dispatch:
 
 env:
   CI: true
