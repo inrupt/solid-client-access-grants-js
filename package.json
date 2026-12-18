@@ -123,7 +123,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "jest-location-mock": "^4.0.1",
     "license-checker": "^25.0.1",
-    "rdf-isomorphic": "^2.0.0",
+    "rdf-isomorphic": "^2.0.2",
     "rollup": "^4.70.2",
     "rollup-plugin-typescript2": "^0.37.0",
     "ts-jest": "^29.4.15",
